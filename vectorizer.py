@@ -81,7 +81,6 @@ for file_path in files:
 if documents_to_add:
     print(f"Adding {len(documents_to_add)} new chunks.")
     vector_store.add_documents(documents_to_add, ids=ids_to_add)
-    vector_store.persist()
 else:
     print("No new documents to add.")
 
