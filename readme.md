@@ -19,7 +19,7 @@ The system acts as a knowledgeable MLOps professor, retrieving relevant course c
 ├── main.py                    # Main agent loop for Q&A
 ├── vectorizer.py              # Document loading and vector store setup
 ├── requirements.txt           # Python dependencies
-├── documents/                 # PDF course materials (IE MLOps sessions)
+├── documents/                 # PDF course materials (MLOPs Sessions)
 └── chrome_langchain_db/       # Chroma vector database
     ├── chroma.sqlite3
     └── [collection data]/
