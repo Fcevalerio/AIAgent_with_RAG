@@ -1,0 +1,13 @@
+# Data Manipulation
+numpy
+pandas
+
+# Data Processing
+pypdf
+
+# Agent Libraries
+langchain
+langchain-ollama
+langchain-chroma
+langchain_community
+langchain_text_splitters
